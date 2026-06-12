@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Peaceful Listen</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+
+<script src="https://www.youtube.com/iframe_api"></script>
+</head>
+
+<body>
+
+<header>
+<h1>🎵 Peaceful Listen</h1>
+
+<div class="search-box">
+<input id="searchInput" placeholder="Search music">
+<button onclick="searchMusic()">Search</button>
+</div>
+</header>
+
+<div id="player"></div>
+
+<div class="controls">
+<button onclick="previousSong()">⏮</button>
+<button onclick="nextSong()">⏭</button>
+<button onclick="savePlaylist()">💾 Save Playlist</button>
+</div>
+
+<div id="results"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
